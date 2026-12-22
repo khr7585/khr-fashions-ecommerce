@@ -655,7 +655,7 @@ document.getElementById("contactForm").addEventListener("submit", async (e) => {
 
   const timeout = setTimeout(() => {
     controller.abort();
-  }, 30000);
+  }, 90000);
 
   try {
     const res = await fetch(CONTACT_API_URL, {
