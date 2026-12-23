@@ -1,9 +1,7 @@
-// const API_URL = "http://localhost:3000";
-// const API_URL = "https://fashion-site-0onq.onrender.com";
 const API_URL =
   window.location.hostname === "localhost"
     ? "http://localhost:3000"
-    : "https://fashion-site-0onq.onrender.com";
+    : "https://khr-fashions-backend.onrender.com";
 function goto_login() {
   window.location.href = "./login-page/index.html";
 }
@@ -356,19 +354,19 @@ function runSearch() {
 searchInput.addEventListener("input", runSearch);
 renderChips();
 
-function openSearch(e) {
-  if (e) e.preventDefault();
+// function openSearch(e) {
+//   if (e) e.preventDefault();
 
-  const target = document.getElementById("our-products");
-  if (target) {
-    target.scrollIntoView({ behavior: "smooth", block: "start" });
-  }
+//   const target = document.getElementById("our-products");
+//   if (target) {
+//     target.scrollIntoView({ behavior: "smooth", block: "start" });
+//   }
 
-  setTimeout(() => {
-    document.getElementById("overlay").classList.add("open");
-    document.body.style.overflow = "hidden";
-  }, 400);
-}
+//   setTimeout(() => {
+//     document.getElementById("overlay").classList.add("open");
+//     document.body.style.overflow = "hidden";
+//   }, 400);
+// }
 //SEARCH PART END
 
 //RAZORPAY START
@@ -426,13 +424,13 @@ function renderSummary() {
     container.innerHTML += `
       <div class="summary-row">
         <span>${item.name} x${item.quantity}</span>
-        <span>$${(price * item.quantity).toFixed(2)}</span>
+        <span>₹${(price * item.quantity).toFixed(2)}</span>
       </div>`;
   });
   document.getElementById("summarySubtotal").textContent =
-    `$${subtotal.toFixed(2)}`;
+    `₹${subtotal.toFixed(2)}`;
   document.getElementById("summaryTotal").textContent =
-    `$${subtotal.toFixed(2)}`;
+    `₹${subtotal.toFixed(2)}`;
   checkoutData.total = subtotal;
   const proceedbtn = document.getElementById("proceedToPayment");
   if (stockIssue) {
@@ -476,6 +474,7 @@ document.getElementById("payNowBtn").addEventListener("click", async () => {
   } catch (err) {
     console.error("Payment error:", err);
     alert("Something went wrong. Please try again.");
+    return;
   }
 
   const rzp = new Razorpay({
@@ -517,86 +516,7 @@ document.getElementById("payNowBtn").addEventListener("click", async () => {
 //RAZORPAY END
 
 //CONTACT START
-// const contactDrawer = document.getElementById("contactDrawer");
-// const contactBackdrop = document.getElementById("contactBackdrop");
 
-// function openContactDrawer() {
-//   contactDrawer.classList.add("open");
-//   contactBackdrop.classList.add("open");
-//   document.body.style.overflow = "hidden";
-//   setOpenDrawer("contact");
-// }
-
-// function closeContactDrawer() {
-//   contactDrawer.classList.remove("open");
-//   contactBackdrop.classList.remove("open");
-//   document.body.style.overflow = "";
-//   clearOpenDrawer("contact");
-// }
-
-// document.getElementById("contactTrigger")?.addEventListener("click", (e) => {
-//   e.preventDefault();
-//   openContactDrawer();
-// });
-
-// document
-//   .getElementById("closeContactDrawer")
-//   .addEventListener("click", closeContactDrawer);
-// contactBackdrop.addEventListener("click", closeContactDrawer);
-// document.addEventListener("keydown", (e) => {
-//   if (e.key === "Escape") closeContactDrawer();
-// });
-
-// const CONTACT_API_URL = "https://fashion-site-0onq.onrender.com/api/contact";
-
-// document.getElementById("contactForm").addEventListener("submit", async (e) => {
-//   e.preventDefault();
-//   const submitBtn = document.getElementById("submitBtn");
-//   const status = document.getElementById("formStatus");
-
-//   const payload = {
-//     name: document.getElementById("name").value.trim(),
-//     email: document.getElementById("email").value.trim(),
-//     phone: document.getElementById("phone").value.trim(),
-//     reason: document.getElementById("reason").value,
-//     message: document.getElementById("message").value.trim(),
-//   };
-
-//   submitBtn.disabled = true;
-//   submitBtn.textContent = "SENDING...";
-//   status.textContent = "";
-//   status.className = "form-status";
-
-//   try {
-//     const res = await fetch(CONTACT_API_URL, {
-//       method: "POST",
-//       headers: { "Content-Type": "application/json" },
-//       body: JSON.stringify(payload),
-//     });
-//     const text = await res.text();
-//     let data;
-
-//     try {
-//       data = JSON.parse(text);
-//     } catch {
-//       throw new Error("Server returned an invalid response. Please try again.");
-//     }
-
-//     if (!res.ok) {
-//       throw new Error(data.error || "Something went wrong");
-//     }
-
-//     status.textContent = "Message sent — we'll get back to you soon.";
-//     status.classList.add("success");
-//     document.getElementById("contactForm").reset();
-//   } catch (err) {
-//     status.textContent = err.message || "Couldn't send message. Try again.";
-//     status.classList.add("error");
-//   } finally {
-//     submitBtn.disabled = false;
-//     submitBtn.textContent = "SEND MESSAGE";
-//   }
-// });
 const contactDrawer = document.getElementById("contactDrawer");
 const contactBackdrop = document.getElementById("contactBackdrop");
 
@@ -629,7 +549,7 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") closeContactDrawer();
 });
 
-const CONTACT_API_URL = "https://fashion-site-0onq.onrender.com/api/contact";
+const CONTACT_API_URL = "https://khr-fashions-backend.onrender.com/api/contact";
 
 document.getElementById("contactForm").addEventListener("submit", async (e) => {
   e.preventDefault();
