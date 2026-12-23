@@ -1,8 +1,7 @@
-// const API_BASE = "https://fashion-site-0onq.onrender.com";
 const API_URL =
   window.location.hostname === "localhost"
     ? "http://localhost:3000"
-    : "https://fashion-site-0onq.onrender.com";
+    : "https://khr-fashions-backend.onrender.com";
 window.checkStrength = function (val) {
   let bar = document.getElementById("strengthBar");
   if (!bar) {
