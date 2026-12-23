@@ -1,8 +1,8 @@
 import { useState } from "react";
-
+import { useCart } from "../context/CartContext";
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
-
+  const { cartCount } = useCart();
   const scrollToCollection = () => {
     document.getElementById("our-products")?.scrollIntoView({
       behavior: "smooth",
@@ -49,7 +49,7 @@ function Navbar() {
 
           <span className="bag-wrapper">
             <a href="/cart">👜</a>
-            <span className="cart-badge">0</span>
+            <span className="cart-badge">{cartCount}</span>
           </span>
         </div>
       </div>

@@ -1,16 +1,18 @@
+import { useCart } from "../context/CartContext";
+
 function ProductCard({ product }) {
+  const { addToCart } = useCart();
+
   const oldPrice =
     product.discount > 0
       ? (product.price / (1 - product.discount / 100)).toFixed(2)
       : null;
 
   return (
-    <div className={`card ${product.stock === 0 ? "out" : ""}`}>
+    <div className="card">
       {product.discount > 0 && <span className="badge sale">Sale</span>}
 
-      <button className="wishlist" aria-label="Add to wishlist">
-        ♡
-      </button>
+      <button className="wishlist">♡</button>
 
       <img src={product.images?.[0]} alt={product.name} />
 
@@ -22,7 +24,11 @@ function ProductCard({ product }) {
           {oldPrice && <span>₹{oldPrice}</span>}
         </p>
 
-        <button className="card-btn" disabled={product.stock === 0}>
+        <button
+          className="card-btn"
+          disabled={product.stock === 0}
+          onClick={() => addToCart(product)}
+        >
           {product.stock === 0 ? "Out of Stock" : "Add to Cart"}
         </button>
       </div>
