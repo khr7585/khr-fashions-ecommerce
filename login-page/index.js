@@ -25,7 +25,6 @@ document.querySelector(".btn-login").addEventListener("click", async () => {
   btn.textContent = "Signing in...";
   btn.disabled = true;
   try {
-    // console.log(`${API_BASE}/api/auth/login`);
     const res = await fetch(`${API_URL}/api/auth/login`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },

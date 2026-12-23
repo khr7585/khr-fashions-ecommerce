@@ -187,7 +187,7 @@
 .checkout-btn:disabled {
   background: #ccc;
   cursor: not-allowed;
-  opacity: 1; /* override the existing hover opacity rule */
+  opacity: 1;
 }
 .cart-item {
   transition: background-color 0.4s ease;
@@ -196,7 +196,6 @@
 .cart-item.qty-flash {
   background-color: #f0f0f0;
 }
-/* stocklimited */
 .qty-btn:disabled {
   opacity: 0.35;
   cursor: not-allowed;

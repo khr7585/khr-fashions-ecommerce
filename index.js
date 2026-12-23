@@ -88,7 +88,6 @@ async function logout() {
   } catch (e) {
     console.error("Logout error:", e.message);
   } finally {
-    // localStorage.removeItem("khrCart");
     window.location.reload();
   }
 }
@@ -353,24 +352,10 @@ function runSearch() {
 
 searchInput.addEventListener("input", runSearch);
 renderChips();
-
-// function openSearch(e) {
-//   if (e) e.preventDefault();
-
-//   const target = document.getElementById("our-products");
-//   if (target) {
-//     target.scrollIntoView({ behavior: "smooth", block: "start" });
-//   }
-
-//   setTimeout(() => {
-//     document.getElementById("overlay").classList.add("open");
-//     document.body.style.overflow = "hidden";
-//   }, 400);
-// }
 //SEARCH PART END
 
 //RAZORPAY START
-let checkoutData = { address: null, cart: [] }; // populate cart from your existing cart state
+let checkoutData = { address: null, cart: [] };
 
 document
   .getElementById("proceedToCheckoutBtn")

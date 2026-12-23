@@ -61,7 +61,6 @@ body {
 .page-overlay-bottom {
   position: absolute;
   inset: 0;
-  /* background: linear-gradient(to top, rgba(0, 0, 0, 0.55) 0%, transparent 50%); */
   z-index: 1;
 }
 

@@ -80,7 +80,7 @@ btn.addEventListener("click", async () => {
     }
     showMessage(
       `Welcome, ${name}! Check your email to verify your account. Redirecting...`,
-      true
+      true,
     );
     setTimeout(() => {
       window.location.href = "../index.html";

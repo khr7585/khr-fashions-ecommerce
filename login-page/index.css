@@ -29,7 +29,6 @@ body {
   overflow: hidden;
 }
 
-/* ── Full page background ── */
 .page {
   position: relative;
   height: 100vh;
@@ -53,22 +52,18 @@ body {
   transform: scale(1);
 }
 
-/* dark overlay across full image */
 .page-overlay {
   position: absolute;
   inset: 0;
   z-index: 1;
 }
 
-/* bottom fade */
 .page-overlay-bottom {
   position: absolute;
   inset: 0;
-  /* background: linear-gradient(to top, rgba(0, 0, 0, 0.55) 0%, transparent 50%); */
   z-index: 1;
 }
 
-/* ── Brand top-left ── */
 .brand {
   position: absolute;
   top: 2.5rem;

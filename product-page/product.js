@@ -57,7 +57,10 @@ async function loadProduct() {
       ? (product.price / (1 - product.discount / 100)).toFixed(2)
       : null;
 
-   document.getElementById("mainImage").src = product.images[0].replace("./images/", "../images/");
+    document.getElementById("mainImage").src = product.images[0].replace(
+      "./images/",
+      "../images/",
+    );
     document.getElementById("mainImage").alt = product.name;
     document.getElementById("productTitle").textContent = product.name;
     document.getElementById("price").textContent =
