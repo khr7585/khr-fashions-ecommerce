@@ -1324,3 +1324,124 @@ body {
     font-size: 20px;
   }
 }
+
+@media (max-width: 768px) {
+  .left-right {
+    padding-left: 14px;
+    padding-right: 14px;
+    overflow: hidden;
+  }
+
+  .products {
+    padding: 20px 0;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .product-grid {
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    row-gap: 25px;
+  }
+
+  .card {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .card img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+  }
+
+  .info {
+    padding: 12px;
+  }
+
+  .info h3 {
+    font-size: 19px;
+    overflow-wrap: anywhere;
+  }
+
+  .card-btn {
+    font-size: 10px;
+    padding: 12px 6px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 55px 20px;
+  }
+
+  .footer h1 {
+    font-size: 48px;
+    margin-bottom: 25px;
+  }
+
+  .footer-links {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    justify-content: center;
+    gap: 20px 45px;
+    padding-top: 15px;
+    margin: 20px 0 35px;
+  }
+
+  .footer-links a {
+    margin: 0;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+  }
+
+  .credit {
+    padding-top: 15px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 768px) {
+  .orders-sidebar {
+    width: min(400px, 100vw);
+    max-width: 100%;
+    height: 100dvh;
+  }
+
+  .orders-header {
+    padding: 20px 18px;
+    gap: 12px;
+  }
+
+  .orders-header h2 {
+    font-size: clamp(17px, 4.5vw, 22px);
+    min-width: 0;
+  }
+
+  .orders-header .close-btn {
+    flex-shrink: 0;
+  }
+
+  .orders-body {
+    padding: 16px;
+    overflow-wrap: anywhere;
+  }
+
+  .order-card {
+    padding: 12px;
+  }
+
+  .order-header {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 768px) {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: clip;
+  }
+}

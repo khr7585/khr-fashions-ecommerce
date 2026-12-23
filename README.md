@@ -19,14 +19,14 @@ A full-stack fashion e-commerce app built with vanilla JavaScript, Node.js, Expr
 
 ## Tech stack
 
-| Layer | Technology |
-| --- | --- |
+| Layer    | Technology                    |
+| -------- | ----------------------------- |
 | Frontend | HTML, CSS, vanilla JavaScript |
-| Backend | Node.js, Express 5 |
-| Database | MongoDB with Mongoose |
-| Auth | JSON Web Tokens, bcryptjs |
-| Payments | Razorpay |
-| Email | Resend |
+| Backend  | Node.js, Express 5            |
+| Database | MongoDB with Mongoose         |
+| Auth     | JSON Web Tokens, bcryptjs     |
+| Payments | Razorpay                      |
+| Email    | Resend                        |
 
 ## Architecture
 
@@ -41,12 +41,12 @@ flowchart LR
 
 ## Screenshots
 
-| Product | Cart |
-| --- | --- |
+| Product                                  | Cart                          |
+| ---------------------------------------- | ----------------------------- |
 | ![Product page](screenshots/product.png) | ![Cart](screenshots/cart.png) |
 
-| Login | Contact |
-| --- | --- |
+| Login                           | Contact                             |
+| ------------------------------- | ----------------------------------- |
 | ![Login](screenshots/login.png) | ![Contact](screenshots/contact.png) |
 
 ## Getting started
@@ -106,26 +106,26 @@ The contact form always posts to the deployed API. To test it locally, change `C
 
 ## API reference
 
-| Method | Endpoint | Login | Description |
-| --- | --- | --- | --- |
-| GET | `/api/health` | No | Health check |
-| POST | `/api/auth/signup` | No | Create an account |
-| POST | `/api/auth/login` | No | Log in |
-| POST | `/api/auth/logout` | No | Log out |
-| GET | `/api/auth/me` | Yes | Current user |
-| POST | `/api/auth/verify-email` | No | Verify with a token |
-| POST | `/api/auth/forgot-password` | No | Email a reset link |
-| POST | `/api/auth/reset-password` | No | Set a new password |
-| GET | `/api/products` | No | List products |
-| GET | `/api/products/:id` | No | Get one product |
-| POST | `/api/products` | No* | Add a product |
-| PUT | `/api/products/:id` | No* | Update a product |
-| DELETE | `/api/products/:id` | No* | Delete a product |
-| GET, PUT | `/api/cart` | Yes | Read or replace the cart |
-| GET | `/api/orders` | Yes | Order history |
-| POST | `/api/create-order` | Yes | Create a Razorpay order |
-| POST | `/api/verify-payment` | Yes | Verify payment and save the order |
-| POST | `/api/contact` | No | Send a contact message |
+| Method   | Endpoint                    | Login | Description                       |
+| -------- | --------------------------- | ----- | --------------------------------- |
+| GET      | `/api/health`               | No    | Health check                      |
+| POST     | `/api/auth/signup`          | No    | Create an account                 |
+| POST     | `/api/auth/login`           | No    | Log in                            |
+| POST     | `/api/auth/logout`          | No    | Log out                           |
+| GET      | `/api/auth/me`              | Yes   | Current user                      |
+| POST     | `/api/auth/verify-email`    | No    | Verify with a token               |
+| POST     | `/api/auth/forgot-password` | No    | Email a reset link                |
+| POST     | `/api/auth/reset-password`  | No    | Set a new password                |
+| GET      | `/api/products`             | No    | List products                     |
+| GET      | `/api/products/:id`         | No    | Get one product                   |
+| POST     | `/api/products`             | No\*  | Add a product                     |
+| PUT      | `/api/products/:id`         | No\*  | Update a product                  |
+| DELETE   | `/api/products/:id`         | No\*  | Delete a product                  |
+| GET, PUT | `/api/cart`                 | Yes   | Read or replace the cart          |
+| GET      | `/api/orders`               | Yes   | Order history                     |
+| POST     | `/api/create-order`         | Yes   | Create a Razorpay order           |
+| POST     | `/api/verify-payment`       | Yes   | Verify payment and save the order |
+| POST     | `/api/contact`              | No    | Send a contact message            |
 
 \* Not yet protected. See below.
 

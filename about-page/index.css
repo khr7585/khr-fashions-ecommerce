@@ -70,3 +70,63 @@
 .about-btn:hover {
   opacity: 0.8;
 }
+
+@media (max-width: 768px) {
+  #about {
+    min-height: 100vh;
+    min-height: 100svh;
+    height: auto;
+    background-position: center center;
+  }
+
+  .about-overlay {
+    min-height: 100vh;
+    min-height: 100svh;
+    height: auto;
+    padding: 85px 18px 45px;
+  }
+
+  .about-box {
+    width: 100%;
+    max-width: 460px;
+    padding: 32px 26px;
+    margin: auto;
+  }
+
+  .about-subtitle {
+    font-size: 14px;
+    letter-spacing: 2.5px;
+  }
+
+  .about-box h2 {
+    font-size: clamp(30px, 7vw, 38px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+  }
+
+  .about-text {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 16px;
+  }
+
+  .about-btn {
+    padding: 14px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 380px) {
+  .about-overlay {
+    padding: 75px 14px 35px;
+  }
+
+  .about-box {
+    padding: 27px 20px;
+  }
+
+  .about-text {
+    font-size: 16px;
+    line-height: 1.65;
+  }
+}
